@@ -1,0 +1,17 @@
+[project]
+name = "fuzzy-clustering"
+version = "0.1.0"
+description = "2D Fuzzy C-Means clustering on UCI Heart Disease in pure Python"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "streamlit>=1.40",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
